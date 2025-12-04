@@ -1,6 +1,6 @@
 class Person:
     def __init__(self, name):
-        self.name= name
+        self.name = name
 
     def introduce(self):
         print(f"Hi, I'm {self.name}.")
@@ -44,7 +44,7 @@ class DeliveryOrder:
     def assign_driver(self, driver):
         # object driver
         self.driver = driver
-    
+
     def summary(self):
         print("Order Summary:")
         print(f"Item: {self.item}")
